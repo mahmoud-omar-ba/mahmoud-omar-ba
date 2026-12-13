@@ -39,7 +39,7 @@ A platform that verifies a medical professional's credentials and controls where
 
 ## HekmaHUB: Health Insurance Coordination Platform
 
-A shared coordination layer between healthcare providers, beneficiaries and insurers, under Ministry of Health oversight.
+The specification set for a shared coordination layer between healthcare providers, beneficiaries and insurers, under Ministry of Health oversight.
 
 **What I did**
 - Defined the business requirements for eligibility checks, pre-authorisation, claims, adjudication, fraud and abuse investigation, disputes and complaints.
@@ -53,7 +53,7 @@ A shared coordination layer between healthcare providers, beneficiaries and insu
 
 ## DRGKSA: National Case-Based Payment (DRG classification and billing)
 
-The platform behind a national case-based payment programme: episode intake, DRG classification, pricing, claims, settlement and reporting.
+The specification set for a national case-based payment programme: episode intake, DRG classification, pricing, claims, settlement and reporting.
 
 **What I did**
 - Wrote the business requirements and the payment business rules for a programme that pays hospitals by episode rather than by line.
