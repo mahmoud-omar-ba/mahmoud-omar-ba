@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Mahmoud Omar Consulting — Health-Tech Systems &amp; Delivery Practice</title>
+  <desc id="desc">Executive dark header banner for Mahmoud Omar Consulting, specializing in healthcare systems analysis, build-ready specifications, financial modelling, and software delivery.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#0F192D"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="84%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E2F4A" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="300" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base canvas -->
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <rect width="1200" height="300" fill="url(#glow)"/>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentLine)"/>
+
+    <!-- Right-side connected systems motif -->
+    <g transform="translate(830, 34)" fill="none">
+      <!-- Outer ring -->
+      <circle cx="170" cy="116" r="102" stroke="#233756" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle cx="170" cy="116" r="64" stroke="#2A4468" stroke-width="1"/>
+      <!-- Connector edges -->
+      <line x1="170" y1="116" x2="170" y2="26" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.3"/>
+      <line x1="170" y1="116" x2="264" y2="86" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.3"/>
+      <line x1="170" y1="116" x2="232" y2="196" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.3"/>
+      <line x1="170" y1="116" x2="108" y2="196" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.3"/>
+      <line x1="170" y1="116" x2="76" y2="86" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.3"/>
+      <!-- Secondary mesh -->
+      <line x1="170" y1="26" x2="264" y2="86" stroke="#334E73" stroke-width="1"/>
+      <line x1="264" y1="86" x2="232" y2="196" stroke="#334E73" stroke-width="1"/>
+      <line x1="232" y1="196" x2="108" y2="196" stroke="#334E73" stroke-width="1"/>
+      <line x1="108" y1="196" x2="76" y2="86" stroke="#334E73" stroke-width="1"/>
+      <line x1="76" y1="86" x2="170" y2="26" stroke="#334E73" stroke-width="1"/>
+
+      <!-- Center hub -->
+      <circle cx="170" cy="116" r="24" fill="#101E33" stroke="#2DD4BF" stroke-width="2"/>
+      <!-- Subtle health/system cross inside center hub -->
+      <path d="M164 116 h12 M170 110 v12" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round"/>
+
+      <!-- Outer nodes -->
+      <g>
+        <circle cx="170" cy="26" r="10" fill="#0F1C30" stroke="#2DD4BF" stroke-width="1.6"/>
+        <circle cx="170" cy="26" r="3" fill="#2DD4BF"/>
+        <circle cx="264" cy="86" r="10" fill="#0F1C30" stroke="#38BDF8" stroke-width="1.6"/>
+        <circle cx="264" cy="86" r="3" fill="#38BDF8"/>
+        <circle cx="232" cy="196" r="10" fill="#0F1C30" stroke="#2DD4BF" stroke-width="1.6"/>
+        <circle cx="232" cy="196" r="3" fill="#2DD4BF"/>
+        <circle cx="108" cy="196" r="10" fill="#0F1C30" stroke="#38BDF8" stroke-width="1.6"/>
+        <circle cx="108" cy="196" r="3" fill="#38BDF8"/>
+        <circle cx="76" cy="86" r="10" fill="#0F1C30" stroke="#2DD4BF" stroke-width="1.6"/>
+        <circle cx="76" cy="86" r="3" fill="#2DD4BF"/>
+      </g>
+
+      <!-- Tiny crisp technical node labels -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#94A3B8" letter-spacing="0.8">
+        <text x="170" y="9" text-anchor="middle">PROVIDERS</text>
+        <text x="282" y="89" text-anchor="start">PAYERS</text>
+        <text x="249" y="200" text-anchor="start">CLINICAL</text>
+        <text x="90" y="200" text-anchor="end">REGULATORY</text>
+        <text x="58" y="89" text-anchor="end">SUPPLY</text>
+      </g>
+    </g>
+
+    <!-- Left content block -->
+    <g transform="translate(64, 58)">
+      <!-- Eyebrow pill -->
+      <rect x="0" y="0" width="296" height="28" rx="14" fill="#13263E" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="18" cy="14" r="4" fill="#2DD4BF"/>
+      <text x="32" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#5EEAD4" letter-spacing="1.4">HEALTH-TECH SYSTEMS &amp; DELIVERY</text>
+
+      <!-- Brand title -->
+      <text x="0" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#F8FAFC" letter-spacing="-0.8">Mahmoud Omar Consulting</text>
+
+      <!-- Subtitle / value proposition -->
+      <text x="0" y="128" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#CBD5E1">
+        We turn complex healthcare and operational requirements into build-ready
+      </text>
+      <text x="0" y="153" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#CBD5E1">
+        specifications, commercial models, and working software systems.
+      </text>
+
+      <!-- Subtle divider -->
+      <line x1="0" y1="184" x2="692" y2="184" stroke="#22344F" stroke-width="1"/>
+
+      <!-- Bottom metadata bar -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#94A3B8" letter-spacing="0.3">
+        <text x="0" y="210">
+          <tspan fill="#2DD4BF">●</tspan>  8 End-to-End Systems
+        </text>
+        <text x="218" y="210">
+          <tspan fill="#38BDF8">●</tspan>  BRD · SRS · FRD · 5-Year Models
+        </text>
+        <text x="518" y="210">
+          <tspan fill="#2DD4BF">●</tspan>  Beni Suef, Egypt
+        </text>
+      </g>
+    </g>
+
+    <!-- Outer crisp border -->
+    <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="none" stroke="#22344F" stroke-width="1"/>
+  </g>
+</svg>

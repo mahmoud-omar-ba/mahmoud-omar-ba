@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 186" width="1200" height="186" role="img" aria-labelledby="title desc">
+  <title id="title">Delivery Model — Four-Phase Engagement Flow</title>
+  <desc id="desc">Four-phase workflow: 01 Discovery and Scoping, 02 Architecture and Specification, 03 Commercial Case, and 04 Build and Handover.</desc>
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#132035"/>
+      <stop offset="100%" stop-color="#0E1829"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="268" height="162" rx="12"/>
+    </clipPath>
+    <clipPath id="cardClipLast">
+      <rect x="0" y="0" width="266" height="162" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <!-- Phase 1 -->
+    <g transform="translate(8, 12)">
+      <g clip-path="url(#cardClip)">
+        <rect width="268" height="162" fill="url(#cardBg)"/>
+        <rect x="0" y="0" width="268" height="4" fill="url(#bar1)"/>
+      </g>
+      <rect x="0.5" y="0.5" width="267" height="161" rx="12" fill="none" stroke="#243857" stroke-width="1"/>
+      <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#2DD4BF" letter-spacing="1.2">PHASE 01</text>
+      <text x="22" y="64" font-size="17" font-weight="700" fill="#F8FAFC">Discovery &amp; Scoping</text>
+      <text x="22" y="92" font-size="13" fill="#94A3B8">Stakeholder alignment, current-state</text>
+      <text x="22" y="111" font-size="13" fill="#94A3B8">process mapping, operating model</text>
+      <text x="22" y="130" font-size="13" fill="#94A3B8">and problem framing.</text>
+    </g>
+
+    <!-- Connector 1 -> 2 -->
+    <g stroke="#2DD4BF" stroke-opacity="0.7" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="282" y1="93" x2="306" y2="93"/>
+      <path d="M300 87 L307 93 L300 99"/>
+    </g>
+
+    <!-- Phase 2 -->
+    <g transform="translate(314, 12)">
+      <g clip-path="url(#cardClip)">
+        <rect width="268" height="162" fill="url(#cardBg)"/>
+        <rect x="0" y="0" width="268" height="4" fill="url(#bar2)"/>
+      </g>
+      <rect x="0.5" y="0.5" width="267" height="161" rx="12" fill="none" stroke="#243857" stroke-width="1"/>
+      <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="1.2">PHASE 02</text>
+      <text x="22" y="64" font-size="17" font-weight="700" fill="#F8FAFC">Architecture &amp; Spec</text>
+      <text x="22" y="92" font-size="13" fill="#94A3B8">Versioned BRD, SRS, and FRD down</text>
+      <text x="22" y="111" font-size="13" fill="#94A3B8">to field level — ERD, state models,</text>
+      <text x="22" y="130" font-size="13" fill="#94A3B8">interfaces, and traceability.</text>
+    </g>
+
+    <!-- Connector 2 -> 3 -->
+    <g stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="588" y1="93" x2="612" y2="93"/>
+      <path d="M606 87 L613 93 L606 99"/>
+    </g>
+
+    <!-- Phase 3 -->
+    <g transform="translate(620, 12)">
+      <g clip-path="url(#cardClip)">
+        <rect width="268" height="162" fill="url(#cardBg)"/>
+        <rect x="0" y="0" width="268" height="4" fill="url(#bar1)"/>
+      </g>
+      <rect x="0.5" y="0.5" width="267" height="161" rx="12" fill="none" stroke="#243857" stroke-width="1"/>
+      <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#2DD4BF" letter-spacing="1.2">PHASE 03</text>
+      <text x="22" y="64" font-size="17" font-weight="700" fill="#F8FAFC">Commercial Case</text>
+      <text x="22" y="92" font-size="13" fill="#94A3B8">Five-year financial model covering</text>
+      <text x="22" y="111" font-size="13" fill="#94A3B8">revenue build-up, cost structure,</text>
+      <text x="22" y="130" font-size="13" fill="#94A3B8">KPIs, cash flow, and sensitivity.</text>
+    </g>
+
+    <!-- Connector 3 -> 4 -->
+    <g stroke="#2DD4BF" stroke-opacity="0.7" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="894" y1="93" x2="918" y2="93"/>
+      <path d="M912 87 L919 93 L912 99"/>
+    </g>
+
+    <!-- Phase 4 -->
+    <g transform="translate(926, 12)">
+      <g clip-path="url(#cardClipLast)">
+        <rect width="266" height="162" fill="url(#cardBg)"/>
+        <rect x="0" y="0" width="266" height="4" fill="url(#bar2)"/>
+      </g>
+      <rect x="0.5" y="0.5" width="265" height="161" rx="12" fill="none" stroke="#243857" stroke-width="1"/>
+      <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="1.2">PHASE 04</text>
+      <text x="22" y="64" font-size="17" font-weight="700" fill="#F8FAFC">Build &amp; Handover</text>
+      <text x="22" y="92" font-size="13" fill="#94A3B8">Structured engineering handover,</text>
+      <text x="22" y="111" font-size="13" fill="#94A3B8">or end-to-end delivery of web,</text>
+      <text x="22" y="130" font-size="13" fill="#94A3B8">offline-first POS, and admin apps.</text>
+    </g>
+  </g>
+</svg>
