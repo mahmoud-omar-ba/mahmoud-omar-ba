@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
-  <title id="title">Mahmoud Omar Consulting — Health-Tech Systems &amp; Delivery Practice</title>
-  <desc id="desc">Executive dark header banner for Mahmoud Omar Consulting, specializing in healthcare systems analysis, build-ready specifications, financial modelling, and software delivery.</desc>
+  <title id="title">Mahmoud Omar — Mid-Level Business Systems Analyst</title>
+  <desc id="desc">Dark header banner for Mahmoud Omar, a mid-level business systems analyst working on health-tech specifications, financial models, and web software delivery.</desc>
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1220"/>
@@ -84,19 +84,19 @@
     <!-- Left content block -->
     <g transform="translate(64, 58)">
       <!-- Eyebrow pill -->
-      <rect x="0" y="0" width="296" height="28" rx="14" fill="#13263E" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="0" y="0" width="334" height="28" rx="14" fill="#13263E" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1"/>
       <circle cx="18" cy="14" r="4" fill="#2DD4BF"/>
-      <text x="32" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#5EEAD4" letter-spacing="1.4">HEALTH-TECH SYSTEMS &amp; DELIVERY</text>
+      <text x="32" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#5EEAD4" letter-spacing="1.4">MID-LEVEL BUSINESS SYSTEMS ANALYST</text>
 
-      <!-- Brand title -->
-      <text x="0" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#F8FAFC" letter-spacing="-0.8">Mahmoud Omar Consulting</text>
+      <!-- Name / wordmark -->
+      <text x="0" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#F8FAFC" letter-spacing="-0.8">Mahmoud Omar</text>
 
       <!-- Subtitle / value proposition -->
       <text x="0" y="128" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#CBD5E1">
-        We turn complex healthcare and operational requirements into build-ready
+        Business systems analysis, build-ready specifications, financial models,
       </text>
       <text x="0" y="153" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#CBD5E1">
-        specifications, commercial models, and working software systems.
+        and practical web software — focused on healthcare and operations.
       </text>
 
       <!-- Subtle divider -->

@@ -3,12 +3,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Mahmoud Omar Consulting — Health-Tech Systems &amp; Delivery Practice" src="./assets/banner-light.svg" width="100%" />
+  <img alt="Mahmoud Omar — Mid-Level Business Systems Analyst" src="./assets/banner-light.svg" width="100%" />
 </picture>
 
 <br />
 
-[![Business Inquiries](https://img.shields.io/badge/Inquiries-mhmodom81%40gmail.com-0F766E?style=flat-square&logo=gmail&logoColor=white)](mailto:mhmodom81@gmail.com?subject=Project%20Inquiry%20%E2%80%94%20Mahmoud%20Omar%20Consulting)
+[![Inquiries](https://img.shields.io/badge/Email-mhmodom81%40gmail.com-0F766E?style=flat-square&logo=gmail&logoColor=white)](mailto:mhmodom81@gmail.com?subject=Project%20Inquiry%20%E2%80%94%20Mahmoud%20Omar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mahmoud%20Omar-0369A1?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-omar-5aa001162)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-%D8%A8%D9%83%D8%B1%D8%A9%20Planner-1E293B?style=flat-square&logo=safari&logoColor=white)](https://bokra-planner.surge.sh/)
 
@@ -16,40 +16,40 @@
 
 ---
 
-**Mahmoud Omar Consulting** is a specialist health-tech systems and delivery practice. We help healthcare organizations, payers, national programmes, and commercial operators move from ambiguous business problems to **build-ready specifications, defensible financial cases, and working software**.
+I am **Mahmoud Omar**, a **mid-level Business Systems Analyst** working across health-tech and operational software. I help teams turn messy business requirements into **build-ready specifications, practical financial models, and working web applications**.
 
-Every engagement is anchored in versioned, audit-ready documentation — business requirements, software and functional specifications down to field level, data and interface models, and five-year commercial models — ready for procurement, engineering handover, or direct delivery.
+My documentation work is delivered as structured, versioned sets — business requirements, software and functional specifications down to field level, data and interface models, and five-year financial models — ready for engineering handoff or direct build.
 
 ---
 
-## Core Services
+## Services & Capabilities
 
-| Practice Area | What We Deliver | Ideal For |
+| Area | What I Deliver | Useful When |
 | :--- | :--- | :--- |
-| **Systems & Business Analysis** | Business Requirements Documents (BRDs) with acceptance criteria, current/target-state process maps, stakeholder & actor models, business rules, and KPI frameworks. | Healthcare leaders & programme teams framing complex initiatives before spending on build. |
-| **Functional & Data Specification** | Software & Functional Requirements Specifications (SRS / FRD) down to field level, screen registers, use cases, ERDs, state machines, data dictionaries, and interface specs. | Engineering teams, system integrators, and RFP issuers who need zero ambiguity. |
-| **Commercial & Financial Modelling** | Five-year models covering market sizing, revenue build-up, per-episode/transaction unit economics, cost structure, headcount, cash flow, and sensitivity analysis. | Founders, executives, and national programmes building an investment or budget case. |
-| **Software Delivery** | End-to-end design and build of web applications, customer storefronts, offline-first POS systems, and admin panels using HTML/CSS/JS, SQL, and Supabase. | Operators who need pragmatic, owned software with zero recurring platform lock-in. |
+| **Systems & Business Analysis** | Business Requirements Documents (BRDs) with acceptance criteria, current/target-state process maps, stakeholder & actor models, business rules, and KPI frameworks. | You need clear scope, workflows, and requirements before development starts. |
+| **Functional & Data Specification** | Software & Functional Requirements Specifications (SRS / FRD) down to field level, screen registers, use cases, ERDs, state machines, data dictionaries, and interface specs. | Engineers or integrators need unambiguous specs they can build from directly. |
+| **Financial Modelling** | Five-year models covering market sizing, revenue build-up, per-episode/transaction unit economics, cost structure, headcount, cash flow, and sensitivity analysis. | You need a structured business or budget case to evaluate a product or programme. |
+| **Web Software Delivery** | Design and build of practical web apps, customer storefronts, offline-first POS systems, and admin panels using HTML/CSS/JS, SQL, and Supabase. | You want straightforward, owned software without recurring platform lock-in. |
 
 ---
 
-## Delivery Model
+## How I Work
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/engagement-flow-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/engagement-flow-light.svg" />
-  <img alt="Four-Phase Engagement Flow: Discovery &amp; Scoping, Architecture &amp; Spec, Commercial Case, Build &amp; Handover" src="./assets/engagement-flow-light.svg" width="100%" />
+  <img alt="Four-Phase Workflow: Discovery &amp; Scoping, Architecture &amp; Spec, Commercial Case, Build &amp; Handover" src="./assets/engagement-flow-light.svg" width="100%" />
 </picture>
 
 </div>
 
-> **Governance Standard:** All specification packages are delivered as **versioned sets** (`BRD` · `SRS` · `FRD` · `Financial Case`) with document control, change logs, requirement-to-screen-to-test traceability, and formal approval blocks. Full project document sets are private and **available on request** for qualified inquiries.
+> **Documentation Standard:** Specification packages are issued as **versioned sets** (`BRD` · `SRS` · `FRD` · `Financial Case`) with document control, change logs, requirement-to-screen-to-test traceability, and approval blocks. Full project document sets are private and **available on request**.
 
 ---
 
-## Selected Systems & Case Studies
+## Selected Projects & Case Studies
 
 | System / Project | Sector & Scope | Key Deliverables | Outcome |
 | :--- | :--- | :--- | :--- |
@@ -87,7 +87,7 @@ A platform that verifies a medical professional's credentials and controls where
 
 The specification set for a shared coordination layer between healthcare providers, beneficiaries, and insurers under Ministry of Health oversight.
 
-- **Delivered:** Business requirements for eligibility checks, pre-authorisation, claims, adjudication, fraud and abuse investigation, disputes, and complaints; full screen register for all four parties with fields, validations, and message flows; shared episode data model and carrying interfaces; five-year commercial model built from transaction and participation fees.
+- **Delivered:** Business requirements for eligibility checks, pre-authorisation, claims, adjudication, fraud and abuse investigation, disputes, and complaints; full screen register for all four parties with fields, validations, and message flows; shared episode data model and carrying interfaces; five-year financial model built from transaction and participation fees.
 - **Business Value:** One shared record of every check, approval, claim, decision, and dispute — questions are answered once instead of argued three times, and regulators see live flow rather than monthly summaries.
 </details>
 
@@ -138,9 +138,9 @@ A working ordering system designed, specified, and built end-to-end — taking t
 
 ---
 
-## Live Product Showcase
+## Live Project
 
-- **[بكرة (Bokra) Planner](https://bokra-planner.surge.sh/)** — A live web application designed and shipped by the practice.
+- **[بكرة (Bokra) Planner](https://bokra-planner.surge.sh/)** — A live web planner application I designed and built.
 
 ---
 
@@ -151,22 +151,22 @@ A working ordering system designed, specified, and built end-to-end — taking t
 | **Analysis** | Business requirements with acceptance criteria · Current/target-state process mapping · Stakeholder & actor modelling · Business rules · KPIs · End-to-end traceability (requirement → screen → test) |
 | **Data & Integration** | Entity-relationship models (ERD) · Data dictionaries · Interface & field mapping · Lifecycle state models |
 | **Specification** | Field-level functional specs (screens, validations, messages, roles) · Use cases (main, alternate & exception flows) |
-| **Commercial** | Five-year financial models · Market & revenue build-up · Cost structure · Headcount · Cash flow · Sensitivity analysis |
+| **Financial Modelling** | Five-year financial models · Market & revenue build-up · Cost structure · Headcount · Cash flow · Sensitivity analysis |
 | **Document Governance** | Versioned `BRD` · `SRS` · `FRD` · Financial Case sets with document control, change logs, and approval blocks |
-| **Engineering & Build** | HTML · CSS · JavaScript · Offline-first web apps · SQL · Supabase |
+| **Build & Tech** | HTML · CSS · JavaScript · Offline-first web apps · SQL · Supabase |
 
 ---
 
-## Start a Conversation
+## Get in Touch
 
-Looking to scope a health-tech platform, turn an operational problem into a build-ready specification set, or request a sample from one of the private documentation packages above?
+Need help documenting a system, translating requirements into build-ready specs, or want to see a sample from one of the private documentation sets above?
 
 | Channel | Details |
 | :--- | :--- |
-| **Email** | [mhmodom81@gmail.com](mailto:mhmodom81@gmail.com?subject=Project%20Inquiry%20%E2%80%94%20Mahmoud%20Omar%20Consulting) — Project inquiries, RFPs & sample document requests |
-| **LinkedIn** | [linkedin.com/in/mahmoud-omar-5aa001162](https://www.linkedin.com/in/mahmoud-omar-5aa001162) — Direct messages & partnership inquiries |
+| **Email** | [mhmodom81@gmail.com](mailto:mhmodom81@gmail.com?subject=Project%20Inquiry%20%E2%80%94%20Mahmoud%20Omar) — Project inquiries & sample document requests |
+| **LinkedIn** | [linkedin.com/in/mahmoud-omar-5aa001162](https://www.linkedin.com/in/mahmoud-omar-5aa001162) — Direct messages & collaborations |
 
 <div align="center">
   <br />
-  <sub>© 2026 <strong>Mahmoud Omar Consulting</strong> · Health-Tech Systems &amp; Delivery Practice</sub>
+  <sub>© 2026 <strong>Mahmoud Omar</strong> · Mid-Level Business Systems Analyst</sub>
 </div>
