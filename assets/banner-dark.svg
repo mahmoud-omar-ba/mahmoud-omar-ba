@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 352" width="1200" height="352" role="img" aria-labelledby="title desc">
   <title id="title">Mahmoud Omar — Mid-Level Business Systems Analyst</title>
-  <desc id="desc">Dark header banner for Mahmoud Omar showcasing the projects documented in this repository: AccuRad, MedicPass &amp; AccrePass, HekmaHUB, DRGKSA, Hajez, MedClaim, MediSupply, Coffee Shop POS, and Bokra Planner.</desc>
+  <desc id="desc">Dark header banner for Mahmoud Omar showcasing the projects documented in this repository: AccuRad, MedicPass &amp; AccrePass, HekmaHUB, DRGKSA, Hajez, MediSupply, Coffee Shop POS, and Bokra Planner.</desc>
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1220"/>
@@ -97,7 +97,7 @@
       <!-- Subtle meta line -->
       <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#94A3B8" letter-spacing="0.2">
         <text x="0" y="186">
-          <tspan fill="#2DD4BF">●</tspan>  8 Systems Documented
+          <tspan fill="#2DD4BF">●</tspan>  7 Systems Documented
         </text>
         <text x="202" y="186">
           <tspan fill="#38BDF8">●</tspan>  BRD · SRS · FRD · 5-Year Models
@@ -117,57 +117,51 @@
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#E2E8F0">
       <!-- 1. AccuRad -->
       <g transform="translate(64, 294)">
-        <rect width="84" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
-        <circle cx="14" cy="15" r="3" fill="#2DD4BF"/>
-        <text x="24" y="19">AccuRad</text>
+        <rect width="90" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
+        <circle cx="17" cy="15" r="3" fill="#2DD4BF"/>
+        <text x="27" y="19">AccuRad</text>
       </g>
       <!-- 2. MedicPass & AccrePass -->
-      <g transform="translate(164, 294)">
-        <rect width="175" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
-        <circle cx="14" cy="15" r="3" fill="#38BDF8"/>
-        <text x="24" y="19">MedicPass &amp; AccrePass</text>
+      <g transform="translate(178, 294)">
+        <rect width="181" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
+        <circle cx="17" cy="15" r="3" fill="#38BDF8"/>
+        <text x="27" y="19">MedicPass &amp; AccrePass</text>
       </g>
       <!-- 3. HekmaHUB -->
-      <g transform="translate(355, 294)">
-        <rect width="90" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
-        <circle cx="14" cy="15" r="3" fill="#2DD4BF"/>
-        <text x="24" y="19">HekmaHUB</text>
+      <g transform="translate(383, 294)">
+        <rect width="96" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
+        <circle cx="17" cy="15" r="3" fill="#2DD4BF"/>
+        <text x="27" y="19">HekmaHUB</text>
       </g>
       <!-- 4. DRGKSA -->
-      <g transform="translate(461, 294)">
-        <rect width="76" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
-        <circle cx="14" cy="15" r="3" fill="#38BDF8"/>
-        <text x="24" y="19">DRGKSA</text>
+      <g transform="translate(503, 294)">
+        <rect width="82" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
+        <circle cx="17" cy="15" r="3" fill="#38BDF8"/>
+        <text x="27" y="19">DRGKSA</text>
       </g>
       <!-- 5. Hajez -->
-      <g transform="translate(552, 294)">
-        <rect width="69" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
-        <circle cx="14" cy="15" r="3" fill="#2DD4BF"/>
-        <text x="24" y="19">Hajez</text>
+      <g transform="translate(609, 294)">
+        <rect width="75" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
+        <circle cx="17" cy="15" r="3" fill="#2DD4BF"/>
+        <text x="27" y="19">Hajez</text>
       </g>
-      <!-- 6. MedClaim -->
-      <g transform="translate(637, 294)">
-        <rect width="90" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
-        <circle cx="14" cy="15" r="3" fill="#38BDF8"/>
-        <text x="24" y="19">MedClaim</text>
+      <!-- 6. MediSupply -->
+      <g transform="translate(708, 294)">
+        <rect width="109" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
+        <circle cx="17" cy="15" r="3" fill="#38BDF8"/>
+        <text x="27" y="19">MediSupply</text>
       </g>
-      <!-- 7. MediSupply -->
-      <g transform="translate(743, 294)">
-        <rect width="103" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
-        <circle cx="14" cy="15" r="3" fill="#2DD4BF"/>
-        <text x="24" y="19">MediSupply</text>
+      <!-- 7. Coffee Shop POS -->
+      <g transform="translate(841, 294)">
+        <rect width="142" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
+        <circle cx="17" cy="15" r="3" fill="#2DD4BF"/>
+        <text x="27" y="19">Coffee Shop POS</text>
       </g>
-      <!-- 8. Coffee Shop POS -->
-      <g transform="translate(862, 294)">
-        <rect width="136" height="30" rx="7" fill="#132238" stroke="#2A4365" stroke-width="1"/>
-        <circle cx="14" cy="15" r="3" fill="#38BDF8"/>
-        <text x="24" y="19">Coffee Shop POS</text>
-      </g>
-      <!-- 9. Bokra Planner -->
-      <g transform="translate(1013, 294)">
-        <rect width="123" height="30" rx="7" fill="#132238" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1"/>
-        <circle cx="14" cy="15" r="3" fill="#2DD4BF"/>
-        <text x="24" y="19">Bokra Planner</text>
+      <!-- 8. Bokra Planner -->
+      <g transform="translate(1007, 294)">
+        <rect width="129" height="30" rx="7" fill="#132238" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1"/>
+        <circle cx="17" cy="15" r="3" fill="#38BDF8"/>
+        <text x="27" y="19">Bokra Planner</text>
       </g>
     </g>
 

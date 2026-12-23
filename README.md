@@ -58,7 +58,6 @@ My documentation work is delivered as structured, versioned sets — business re
 | **HekmaHUB** | Health Insurance Coordination (MoH) | 4-party screen register · shared episode data model · 5-yr model | One shared record across provider, payer, beneficiary & regulator. |
 | **DRGKSA** | National Case-Based Payment (DRG) | 14 screens · 10 modules · grouping & settlement rules · 5-yr model | Reproducible, rule-based hospital episode billing & auditability. |
 | **Hajez (Easy Connect)** | Regional Unified Patient Booking | 13 screens · appointment state machine · interface & report specs | Self-service booking with live demand and no-show visibility. |
-| **MedClaim** | AI-Assisted Claims & Verification | 12 screens · rule & audit model · exchange & payment interfaces | Automated first pass with explainable, re-runnable decisions. |
 | **MediSupply** | Healthcare Supply Chain Marketplace | Buyer, seller & compliance specs · field dictionary · 5-yr financials | Governed medical equipment procurement on one shared record. |
 | **Coffee Shop Ordering Stack** | Retail Ordering, POS & Admin *(Shipped)* | Storefront (WhatsApp) · offline-first cashier POS · admin panel | Fully owned operating stack with no monthly platform fee. |
 
@@ -107,15 +106,6 @@ One regional booking journey across providers, designed for both patients and fr
 
 - **Delivered:** Business problem definition, objectives, operating model, and requirements for regional booking; **13 screens** across the patient channel and provider portal with appointment state machine, notification catalogue, interface field specs, and report specifications; provider scheduling data and interface models; success measures anchored to source records for the financial case.
 - **Business Value:** Patients find and book the right appointment without a phone call, while authorities see demand, capacity, and no-shows in real time.
-</details>
-
-<details>
-<summary><strong>MedClaim</strong> — AI-Assisted Claims and Verification</summary>
-
-A claims platform where automated rule checks handle the first pass and human reviewers decide the exceptions.
-
-- **Delivered:** End-to-end specification of claim intake, eligibility, coding, medical-necessity, scoring, and review routing; **12 screen specifications** including review workbench, claim detail, rule authoring, and configuration; rule and audit model making every automated decision explainable and re-runnable; interfaces to the claims exchange, payment rail, and audit extract.
-- **Business Value:** Claims are validated against rules before payout, every automated decision is traceable, and reviewers focus strictly on cases requiring judgement.
 </details>
 
 <details>
