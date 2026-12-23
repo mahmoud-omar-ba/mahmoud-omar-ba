@@ -103,11 +103,11 @@
         <text x="0" y="210">
           <tspan fill="#0F766E">●</tspan>  8 End-to-End Systems
         </text>
-        <text x="218" y="210">
+        <text x="206" y="210">
           <tspan fill="#0369A1">●</tspan>  BRD · SRS · FRD · 5-Year Models
         </text>
-        <text x="518" y="210">
-          <tspan fill="#0F766E">●</tspan>  Beni Suef, Egypt
+        <text x="494" y="210">
+          <tspan fill="#0F766E">●</tspan>  Specs to Working Software
         </text>
       </g>
     </g>

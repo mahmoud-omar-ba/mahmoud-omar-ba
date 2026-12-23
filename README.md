@@ -11,7 +11,6 @@
 [![Business Inquiries](https://img.shields.io/badge/Inquiries-mhmodom81%40gmail.com-0F766E?style=flat-square&logo=gmail&logoColor=white)](mailto:mhmodom81@gmail.com?subject=Project%20Inquiry%20%E2%80%94%20Mahmoud%20Omar%20Consulting)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mahmoud%20Omar-0369A1?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-omar-5aa001162)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-%D8%A8%D9%83%D8%B1%D8%A9%20Planner-1E293B?style=flat-square&logo=safari&logoColor=white)](https://bokra-planner.surge.sh/)
-[![Location](https://img.shields.io/badge/Base-Beni%20Suef%2C%20Egypt-334155?style=flat-square)](https://github.com/mahmoud-omar-ba)
 
 </div>
 
@@ -166,7 +165,6 @@ Looking to scope a health-tech platform, turn an operational problem into a buil
 | :--- | :--- |
 | **Email** | [mhmodom81@gmail.com](mailto:mhmodom81@gmail.com?subject=Project%20Inquiry%20%E2%80%94%20Mahmoud%20Omar%20Consulting) — Project inquiries, RFPs & sample document requests |
 | **LinkedIn** | [linkedin.com/in/mahmoud-omar-5aa001162](https://www.linkedin.com/in/mahmoud-omar-5aa001162) — Direct messages & partnership inquiries |
-| **Location** | Beni Suef, Egypt — Remote & regional engagements |
 
 <div align="center">
   <br />
